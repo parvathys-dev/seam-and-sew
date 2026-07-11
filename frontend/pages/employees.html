@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Employees • Seam & Sew</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/employees.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="sidebar-logo">
+
+<div class="brand-mark">S</div>
+
+<span>Seam & Sew</span>
+
+</div>
+
+<ul class="sidebar-menu">
+
+<li><a href="dashboard.html"><i class="ti ti-layout-dashboard"></i>Dashboard</a></li>
+
+<li><a href="customers.html"><i class="ti ti-users"></i>Customers</a></li>
+
+<li><a href="orders.html"><i class="ti ti-shirt"></i>Orders</a></li>
+
+<li><a href="measurements.html"><i class="ti ti-ruler-2"></i>Measurements</a></li>
+
+<li class="active"><a href="#"><i class="ti ti-user-star"></i>Employees</a></li>
+
+<li><a href="inventory.html"><i class="ti ti-package"></i>Inventory</a></li>
+
+<li><a href="invoices.html"><i class="ti ti-file-invoice"></i>Invoices</a></li>
+
+<li><a href="payments.html"><i class="ti ti-credit-card"></i>Payments</a></li>
+
+<li><a href="reports.html"><i class="ti ti-chart-bar"></i>Reports</a></li>
+
+<li><a href="settings.html"><i class="ti ti-settings"></i>Settings</a></li>
+
+</ul>
+
+</aside>
+
+<main class="dashboard-content">
+
+<header class="dashboard-header">
+
+<div>
+
+<h1>Employees</h1>
+
+<p>Manage tailors and helpers.</p>
+
+</div>
+
+<div class="dashboard-actions">
+
+<input
+id="searchEmployee"
+placeholder="Search Employee">
+
+<button
+class="btn btn-primary"
+id="addEmployeeBtn">
+
+<i class="ti ti-plus"></i>
+
+New Employee
+
+</button>
+
+</div>
+
+</header>
+
+<div class="table-card">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Role</th>
+
+<th>Phone</th>
+
+<th>Status</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="employeeTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<!-- Modal -->
+
+<div class="modal" id="employeeModal">
+
+<div class="modal-content">
+
+<h2>Employee</h2>
+
+<form id="employeeForm">
+
+<input type="hidden" id="employeeId">
+
+<div class="form-group">
+
+<label>Name</label>
+
+<input id="empName" required>
+
+</div>
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input id="empEmail" type="email" required>
+
+</div>
+
+<div class="form-group">
+
+<label>Password</label>
+
+<input id="empPassword" type="password">
+
+</div>
+
+<div class="form-group">
+
+<label>Phone</label>
+
+<input id="empPhone">
+
+</div>
+
+<div class="form-group">
+
+<label>Role</label>
+
+<select id="empRole">
+
+<option value="tailor">Tailor</option>
+
+<option value="helper">Helper</option>
+
+<option value="admin">Admin</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Salary</label>
+
+<input
+id="empSalary"
+type="number">
+
+</div>
+
+<div class="modal-actions">
+
+<button
+type="button"
+class="btn btn-ghost"
+id="cancelEmployee">
+
+Cancel
+
+</button>
+
+<button
+type="submit"
+class="btn btn-primary">
+
+Save Employee
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/employees.js"></script>
+
+</body>
+
+</html>

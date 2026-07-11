@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customers • Seam & Sew</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/customers.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="sidebar-logo">
+
+<div class="brand-mark">S</div>
+
+<span>Seam & Sew</span>
+
+</div>
+
+<ul class="sidebar-menu">
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="ti ti-layout-dashboard"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="#">
+
+<i class="ti ti-users"></i>
+
+Customers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="orders.html">
+
+<i class="ti ti-shirt"></i>
+
+Orders
+
+</a>
+
+</li>
+
+<li>
+
+<a href="measurements.html">
+
+<i class="ti ti-ruler-2"></i>
+
+Measurements
+
+</a>
+
+</li>
+
+<li>
+
+<a href="employees.html">
+
+<i class="ti ti-user-star"></i>
+
+Employees
+
+</a>
+
+</li>
+
+<li>
+
+<a href="inventory.html">
+
+<i class="ti ti-package"></i>
+
+Inventory
+
+</a>
+
+</li>
+
+<li>
+
+<a href="invoices.html">
+
+<i class="ti ti-file-invoice"></i>
+
+Invoices
+
+</a>
+
+</li>
+
+<li>
+
+<a href="payments.html">
+
+<i class="ti ti-credit-card"></i>
+
+Payments
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reports.html">
+
+<i class="ti ti-chart-bar"></i>
+
+Reports
+
+</a>
+
+</li>
+
+<li>
+
+<a href="settings.html">
+
+<i class="ti ti-settings"></i>
+
+Settings
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="dashboard-content">
+
+<header class="dashboard-header">
+
+<div>
+
+<h1>Customers</h1>
+
+<p>Manage customer information and measurements.</p>
+
+</div>
+
+<div class="dashboard-actions">
+
+<input
+type="text"
+id="searchCustomer"
+placeholder="Search customers...">
+
+<button
+class="btn btn-primary"
+id="addCustomerBtn">
+
+<i class="ti ti-plus"></i>
+
+Add Customer
+
+</button>
+
+</div>
+
+</header>
+
+<div class="table-card">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Phone</th>
+
+<th>Email</th>
+
+<th>Total Orders</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="customersTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<!-- Add Customer Modal -->
+
+<div
+class="modal"
+id="customerModal">
+
+<div class="modal-content">
+
+<h2>Add Customer</h2>
+
+<form id="customerForm">
+
+<input
+type="hidden"
+id="customerId">
+
+<div class="form-group">
+
+<label>Name</label>
+
+<input
+id="customerName"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Phone</label>
+
+<input
+id="customerPhone"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+id="customerEmail">
+
+</div>
+
+<div class="form-group">
+
+<label>Address</label>
+
+<textarea
+id="customerAddress"></textarea>
+
+</div>
+
+<div class="form-group">
+
+<label>Notes</label>
+
+<textarea
+id="customerNotes"></textarea>
+
+</div>
+
+<div class="modal-actions">
+
+<button
+type="button"
+class="btn btn-ghost"
+id="cancelCustomer">
+
+Cancel
+
+</button>
+
+<button
+type="submit"
+class="btn btn-primary">
+
+Save Customer
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/customers.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reports • Seam & Sew</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/reports.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="sidebar-logo">
+
+<div class="brand-mark">S</div>
+
+<span>Seam & Sew</span>
+
+</div>
+
+<ul class="sidebar-menu">
+
+<li><a href="dashboard.html"><i class="ti ti-layout-dashboard"></i>Dashboard</a></li>
+<li><a href="customers.html"><i class="ti ti-users"></i>Customers</a></li>
+<li><a href="orders.html"><i class="ti ti-shirt"></i>Orders</a></li>
+<li><a href="measurements.html"><i class="ti ti-ruler-2"></i>Measurements</a></li>
+<li><a href="employees.html"><i class="ti ti-user-star"></i>Employees</a></li>
+<li><a href="inventory.html"><i class="ti ti-package"></i>Inventory</a></li>
+<li><a href="invoices.html"><i class="ti ti-file-invoice"></i>Invoices</a></li>
+<li><a href="payments.html"><i class="ti ti-credit-card"></i>Payments</a></li>
+
+<li class="active">
+
+<a href="#">
+
+<i class="ti ti-chart-bar"></i>
+
+Reports
+
+</a>
+
+</li>
+
+<li><a href="settings.html"><i class="ti ti-settings"></i>Settings</a></li>
+
+</ul>
+
+</aside>
+
+<main class="dashboard-content">
+
+<header class="dashboard-header">
+
+<div>
+
+<h1>Reports & Analytics</h1>
+
+<p>Business insights and statistics.</p>
+
+</div>
+
+<button
+
+class="btn btn-primary"
+
+id="downloadReport">
+
+<i class="ti ti-download"></i>
+
+Export Report
+
+</button>
+
+</header>
+
+<div class="stats-grid">
+
+<div class="stat-card">
+
+<h3>Total Revenue</h3>
+
+<h2 id="totalRevenue">₹0</h2>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Pending Orders</h3>
+
+<h2 id="pendingOrders">0</h2>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Customers</h3>
+
+<h2 id="totalCustomers">0</h2>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Employees</h3>
+
+<h2 id="totalEmployees">0</h2>
+
+</div>
+
+</div>
+
+<div class="charts-grid">
+
+<div class="chart-card">
+
+<h3>Revenue Trend</h3>
+
+<canvas id="revenueChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Order Status</h3>
+
+<canvas id="statusChart"></canvas>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/reports.js"></script>
+
+</body>
+
+</html>

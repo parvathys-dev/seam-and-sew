@@ -1,0 +1,82 @@
+.settings-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:25px;
+
+margin-bottom:30px;
+
+}
+
+.settings-card{
+
+background:var(--color-surface);
+
+border:1px solid var(--color-border);
+
+border-radius:20px;
+
+padding:25px;
+
+box-shadow:var(--shadow-soft);
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.settings-card input,
+.settings-card textarea{
+
+padding:12px;
+
+border-radius:12px;
+
+border:1px solid var(--color-border);
+
+font-family:inherit;
+
+background:var(--color-bg);
+
+color:var(--color-ink);
+
+}
+
+.settings-card textarea{
+
+height:100px;
+
+resize:none;
+
+}
+
+.settings-card label{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+font-weight:500;
+
+}
+
+.settings-card input[type="checkbox"]{
+
+width:18px;
+
+height:18px;
+
+}
+
+button{
+
+margin-top:20px;
+
+}

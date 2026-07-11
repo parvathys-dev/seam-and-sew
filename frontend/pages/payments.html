@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payments • Seam & Sew</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/payments.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="sidebar-logo">
+
+<div class="brand-mark">S</div>
+
+<span>Seam & Sew</span>
+
+</div>
+
+<ul class="sidebar-menu">
+
+<li><a href="dashboard.html"><i class="ti ti-layout-dashboard"></i>Dashboard</a></li>
+<li><a href="customers.html"><i class="ti ti-users"></i>Customers</a></li>
+<li><a href="orders.html"><i class="ti ti-shirt"></i>Orders</a></li>
+<li><a href="measurements.html"><i class="ti ti-ruler-2"></i>Measurements</a></li>
+<li><a href="employees.html"><i class="ti ti-user-star"></i>Employees</a></li>
+<li><a href="inventory.html"><i class="ti ti-package"></i>Inventory</a></li>
+<li><a href="invoices.html"><i class="ti ti-file-invoice"></i>Invoices</a></li>
+
+<li class="active">
+<a href="#">
+<i class="ti ti-credit-card"></i>
+Payments
+</a>
+</li>
+
+<li><a href="reports.html"><i class="ti ti-chart-bar"></i>Reports</a></li>
+<li><a href="settings.html"><i class="ti ti-settings"></i>Settings</a></li>
+
+</ul>
+
+</aside>
+
+<main class="dashboard-content">
+
+<header class="dashboard-header">
+
+<div>
+
+<h1>Payments</h1>
+
+<p>Manage invoice payments.</p>
+
+</div>
+
+<div class="dashboard-actions">
+
+<button
+class="btn btn-primary"
+id="addPaymentBtn">
+
+<i class="ti ti-plus"></i>
+
+Record Payment
+
+</button>
+
+</div>
+
+</header>
+
+<div class="table-card">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Invoice</th>
+<th>Amount</th>
+<th>Method</th>
+<th>Type</th>
+<th>Reference</th>
+<th>Date</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="paymentTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<!-- Modal -->
+
+<div class="modal" id="paymentModal">
+
+<div class="modal-content">
+
+<h2>Record Payment</h2>
+
+<form id="paymentForm">
+
+<div class="form-group">
+
+<label>Invoice ID</label>
+
+<input
+id="invoiceId"
+type="number"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Amount</label>
+
+<input
+id="paymentAmount"
+type="number"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Method</label>
+
+<select id="paymentMethod">
+
+<option value="cash">Cash</option>
+
+<option value="upi">UPI</option>
+
+<option value="card">Card</option>
+
+<option value="bank_transfer">Bank Transfer</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Payment Type</label>
+
+<select id="paymentType">
+
+<option value="advance">Advance</option>
+
+<option value="balance">Balance</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Reference No</label>
+
+<input id="referenceNo">
+
+</div>
+
+<div class="modal-actions">
+
+<button
+type="button"
+class="btn btn-ghost"
+id="cancelPayment">
+
+Cancel
+
+</button>
+
+<button
+type="submit"
+class="btn btn-primary">
+
+Save Payment
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/payments.js"></script>
+
+</body>
+
+</html>

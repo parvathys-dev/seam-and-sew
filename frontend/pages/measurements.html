@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Measurements • Seam & Sew</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/measurements.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="sidebar-logo">
+
+<div class="brand-mark">S</div>
+
+<span>Seam & Sew</span>
+
+</div>
+
+<ul class="sidebar-menu">
+
+<li><a href="dashboard.html"><i class="ti ti-layout-dashboard"></i>Dashboard</a></li>
+
+<li><a href="customers.html"><i class="ti ti-users"></i>Customers</a></li>
+
+<li><a href="orders.html"><i class="ti ti-shirt"></i>Orders</a></li>
+
+<li class="active"><a href="#"><i class="ti ti-ruler-2"></i>Measurements</a></li>
+
+<li><a href="employees.html"><i class="ti ti-user-star"></i>Employees</a></li>
+
+<li><a href="inventory.html"><i class="ti ti-package"></i>Inventory</a></li>
+
+<li><a href="invoices.html"><i class="ti ti-file-invoice"></i>Invoices</a></li>
+
+<li><a href="payments.html"><i class="ti ti-credit-card"></i>Payments</a></li>
+
+<li><a href="reports.html"><i class="ti ti-chart-bar"></i>Reports</a></li>
+
+<li><a href="settings.html"><i class="ti ti-settings"></i>Settings</a></li>
+
+</ul>
+
+</aside>
+
+<main class="dashboard-content">
+
+<header class="dashboard-header">
+
+<div>
+
+<h1>Measurements</h1>
+
+<p>Store and manage customer measurements.</p>
+
+</div>
+
+<div class="dashboard-actions">
+
+<input
+id="customerSearch"
+placeholder="Customer ID">
+
+<button
+class="btn btn-primary"
+id="loadMeasurements">
+
+Load Measurements
+
+</button>
+
+<button
+class="btn btn-primary"
+id="addMeasurement">
+
+New Measurement
+
+</button>
+
+</div>
+
+</header>
+
+<div class="table-card">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Garment</th>
+
+<th>Version</th>
+
+<th>Date</th>
+
+<th>Notes</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="measurementTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<!-- Modal -->
+
+<div class="modal" id="measurementModal">
+
+<div class="modal-content">
+
+<h2>Measurement</h2>
+
+<form id="measurementForm">
+
+<div class="form-group">
+
+<label>Customer ID</label>
+
+<input
+id="mCustomerId"
+type="number"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Garment</label>
+
+<select id="garmentType">
+
+<option value="shirt">Shirt</option>
+
+<option value="pant">Pant</option>
+
+<option value="kurti">Kurti</option>
+
+<option value="blouse">Blouse</option>
+
+<option value="salwar">Salwar</option>
+
+<option value="lehenga">Lehenga</option>
+
+<option value="suit">Suit</option>
+
+<option value="custom">Custom</option>
+
+</select>
+
+</div>
+
+<div class="measurement-grid">
+
+<div class="form-group">
+<label>Chest</label>
+<input id="chest" type="number" step="0.1">
+</div>
+
+<div class="form-group">
+<label>Shoulder</label>
+<input id="shoulder" type="number" step="0.1">
+</div>
+
+<div class="form-group">
+<label>Sleeve</label>
+<input id="sleeve" type="number" step="0.1">
+</div>
+
+<div class="form-group">
+<label>Neck</label>
+<input id="neck" type="number" step="0.1">
+</div>
+
+<div class="form-group">
+<label>Waist</label>
+<input id="waist" type="number" step="0.1">
+</div>
+
+<div class="form-group">
+<label>Length</label>
+<input id="length" type="number" step="0.1">
+</div>
+
+<div class="form-group">
+<label>Hip</label>
+<input id="hip" type="number" step="0.1">
+</div>
+
+<div class="form-group">
+<label>Bottom</label>
+<input id="bottom" type="number" step="0.1">
+</div>
+
+<div class="form-group">
+<label>Inseam</label>
+<input id="inseam" type="number" step="0.1">
+</div>
+
+</div>
+
+<div class="form-group">
+
+<label>Notes</label>
+
+<textarea id="notes"></textarea>
+
+</div>
+
+<div class="modal-actions">
+
+<button
+type="button"
+class="btn btn-ghost"
+id="cancelMeasurement">
+
+Cancel
+
+</button>
+
+<button
+type="submit"
+class="btn btn-primary">
+
+Save
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/measurements.js"></script>
+
+</body>
+</html>

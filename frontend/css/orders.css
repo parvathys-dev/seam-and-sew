@@ -1,0 +1,373 @@
+/* ==========================================
+   Orders Page
+========================================== */
+
+.dashboard-actions{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
+
+}
+
+.dashboard-actions input,
+.dashboard-actions select{
+
+    height:46px;
+
+    padding:0 16px;
+
+    border-radius:12px;
+
+    border:1px solid var(--color-border);
+
+    background:var(--color-surface);
+
+    color:var(--color-ink);
+
+    font-family:inherit;
+
+    transition:.25s;
+
+}
+
+.dashboard-actions input{
+
+    width:240px;
+
+}
+
+.dashboard-actions select{
+
+    width:180px;
+
+}
+
+.dashboard-actions input:focus,
+.dashboard-actions select:focus{
+
+    outline:none;
+
+    border-color:var(--color-primary);
+
+    box-shadow:0 0 0 4px rgba(124,58,237,.12);
+
+}
+
+/* ==========================================
+   Table
+========================================== */
+
+.table-card{
+
+    overflow:hidden;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:rgba(124,58,237,.05);
+
+}
+
+th{
+
+    padding:18px;
+
+    text-align:left;
+
+    font-size:.9rem;
+
+    color:var(--color-ink-soft);
+
+}
+
+td{
+
+    padding:18px;
+
+    border-bottom:1px solid var(--color-border);
+
+}
+
+tbody tr{
+
+    transition:.25s;
+
+}
+
+tbody tr:hover{
+
+    background:rgba(124,58,237,.04);
+
+}
+
+/* ==========================================
+   Status Badge
+========================================== */
+
+.status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:7px 14px;
+
+    border-radius:999px;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+    text-transform:capitalize;
+
+}
+
+.status.pending{
+
+    background:#FFF7ED;
+
+    color:#EA580C;
+
+}
+
+.status.cutting{
+
+    background:#EFF6FF;
+
+    color:#2563EB;
+
+}
+
+.status.stitching{
+
+    background:#EEF2FF;
+
+    color:#4F46E5;
+
+}
+
+.status.trial{
+
+    background:#F5F3FF;
+
+    color:#7C3AED;
+
+}
+
+.status.completed{
+
+    background:#ECFDF5;
+
+    color:#059669;
+
+}
+
+.status.delivered{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.status.cancelled{
+
+    background:#FEF2F2;
+
+    color:#DC2626;
+
+}
+
+/* ==========================================
+   Action Buttons
+========================================== */
+
+.action-buttons{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.action-btn{
+
+    width:38px;
+
+    height:38px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.edit-btn{
+
+    background:rgba(59,130,246,.12);
+
+    color:#2563EB;
+
+}
+
+.delete-btn{
+
+    background:rgba(220,38,38,.12);
+
+    color:#DC2626;
+
+}
+
+.action-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   Modal
+========================================== */
+
+.modal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999;
+
+}
+
+.modal.show{
+
+    display:flex;
+
+}
+
+.modal-content{
+
+    width:620px;
+
+    max-width:95%;
+
+    background:var(--color-surface);
+
+    border-radius:22px;
+
+    border:1px solid var(--color-border);
+
+    padding:32px;
+
+    animation:popup .25s ease;
+
+}
+
+@keyframes popup{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.modal-content h2{
+
+    margin-bottom:24px;
+
+}
+
+.modal-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:16px;
+
+    margin-top:28px;
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:1000px){
+
+.dashboard-actions{
+
+flex-direction:column;
+
+align-items:stretch;
+
+}
+
+.dashboard-actions input,
+.dashboard-actions select{
+
+width:100%;
+
+}
+
+table{
+
+display:block;
+
+overflow-x:auto;
+
+}
+
+}
+
+@media(max-width:650px){
+
+.modal-content{
+
+padding:24px;
+
+}
+
+}

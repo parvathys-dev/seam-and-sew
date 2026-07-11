@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard • Seam & Sew</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="brand-mark">S</div>
+
+            <span>Seam & Sew</span>
+
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li class="active">
+                <a href="#">
+                    <i class="ti ti-layout-dashboard"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="customers.html">
+                    <i class="ti ti-users"></i>
+                    Customers
+                </a>
+            </li>
+
+            <li>
+                <a href="orders.html">
+                    <i class="ti ti-shirt"></i>
+                    Orders
+                </a>
+            </li>
+
+            <li>
+                <a href="measurements.html">
+                    <i class="ti ti-ruler-2"></i>
+                    Measurements
+                </a>
+            </li>
+
+            <li>
+                <a href="employees.html">
+                    <i class="ti ti-user-star"></i>
+                    Employees
+                </a>
+            </li>
+
+            <li>
+                <a href="inventory.html">
+                    <i class="ti ti-package"></i>
+                    Inventory
+                </a>
+            </li>
+
+            <li>
+                <a href="invoices.html">
+                    <i class="ti ti-file-invoice"></i>
+                    Invoices
+                </a>
+            </li>
+
+            <li>
+                <a href="payments.html">
+                    <i class="ti ti-credit-card"></i>
+                    Payments
+                </a>
+            </li>
+
+            <li>
+                <a href="reports.html">
+                    <i class="ti ti-chart-bar"></i>
+                    Reports
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i class="ti ti-settings"></i>
+                    Settings
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="dashboard-content">
+
+        <!-- Header -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <h1>
+
+                    Dashboard
+
+                </h1>
+
+                <p>
+
+                    Welcome back.
+
+                </p>
+
+            </div>
+
+            <div class="dashboard-actions">
+
+                <button class="theme-toggle">
+
+                    <i class="ti ti-moon"></i>
+
+                </button>
+
+                <div class="profile">
+
+                    <div class="avatar">
+
+                        A
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Cards -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <h3>Today's Orders</h3>
+
+                <h2 id="todayOrders">0</h2>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Pending Orders</h3>
+
+                <h2 id="pendingOrders">0</h2>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Completed Orders</h3>
+
+                <h2 id="completedOrders">0</h2>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Monthly Revenue</h3>
+
+                <h2 id="monthlyRevenue">₹0</h2>
+
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+
+        <section class="charts-grid">
+
+            <div class="chart-card">
+
+                <h3>
+
+                    Revenue
+
+                </h3>
+
+                <canvas id="revenueChart"></canvas>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>
+
+                    Order Status
+
+                </h3>
+
+                <canvas id="statusChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- Tables -->
+
+        <section class="table-grid">
+
+            <div class="table-card">
+
+                <h3>
+
+                    Recent Orders
+
+                </h3>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Order</th>
+
+                            <th>Customer</th>
+
+                            <th>Status</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="recentOrdersTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="table-card">
+
+                <h3>
+
+                    Recent Customers
+
+                </h3>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Name</th>
+
+                            <th>Phone</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="recentCustomersTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>
